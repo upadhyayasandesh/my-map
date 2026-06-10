@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="/my-map/cesium/Widgets/widgets.css">
+    <script src="/my-map/cesium/Cesium.js"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Web Map — Cesium + Vite</title>
+    <script type="module" crossorigin src="/my-map/assets/index-C182RD-c.js"></script>
+    <link rel="stylesheet" crossorigin href="/my-map/assets/index-4tRX6zwr.css">
+  </head>
+  <body>
+    <div id="cesiumContainer"></div>
+
+    <!-- Simple interactive control panel -->
+    <div id="panel">
+      <h3>Layers</h3>
+      <label><input type="checkbox" id="toggleBuildings" checked /> Buildings (3D Tiles)</label>
+      <label><input type="checkbox" id="toggleSplat" checked /> Gaussian Splat</label>
+      <label><input type="checkbox" id="toggleWms" checked /> WMS basemap</label>
+
+      <h3>Building opacity</h3>
+      <input type="range" id="opacity" min="0" max="1" step="0.05" value="1" />
+
+      <h3>Fly to</h3>
+      <button id="flyBuildings">Buildings</button>
+      <button id="flySplat">Splat</button>
+
+      <div id="info">Click a building to inspect it.</div>
+    </div>
+
+  </body>
+</html>
